@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo-practice</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>TODO LIST</h1>
+    </div>
+    <main>
+        <form class="input--fields">
+            <input class="input--title" type="text" placeholder="title">
+            <input class="input--description" type="text" placeholder="description">
+            <input class="input--status" type="text" placeholder="status: pending, completed">
+            <button class="btn" type="submit">ADD</button>
+        </form>
+        <div class="rows">
+            <div class="heading sn">S/N</div>
+            <div class="heading title">TITLTE</div>
+            <div class="heading description">DESCRIPTION</div>
+            <div class="heading completed">REMARK</div>
+            <div class="heading ">EDIT</div>
+            <div class="heading ">DELETE</div>
+        </div>
+    </main>
+
+    <div class="backdrop">
+        <form class="modal">
+            <label for="title">Title:</label>
+            <input type="text" class="edit--title">
+            <label for="description">Description</label>
+            <input type="text" class="edit--description">
+            <label for="completed">Remark</label>
+            <input type="text" class="edit--completed">
+            <button class="update">Update</button>
+        </form>
+    </div>
+
+
+
+
+    <script src="script.js" type="module"></script>
+</body>
+
+</html>

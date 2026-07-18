@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo API Documentation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 2rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+        }
+
+        h1 {
+            color: #16a34a;
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            margin-top: 2rem;
+            color: #1d4ed8;
+        }
+
+        code {
+            background: #f1f5f9;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+        }
+
+        .endpoint {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            border-left: 4px solid #16a34a;
+            background: #f8fafc;
+            border-radius: 8px;
+        }
+
+        .method {
+            font-weight: bold;
+            color: #dc2626;
+        }
+
+        pre {
+            background: #111827;
+            color: #f9fafb;
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Todo API Documentation</h1>
+        <p>This document describes the available API endpoints for the todo application.</p>
+
+        <h2>Endpoints</h2>
+
+        <div class="endpoint">
+            <p><span class="method">GET</span> /documentation</p>
+            <p>Displays this documentation page.</p>
+        </div>
+
+        <div class="endpoint">
+            <p><span class="method">POST</span> /post-todo</p>
+            <p>Creates a new todo.</p>
+            <p><strong>Request body:</strong></p>
+            <pre>{
+  "title": "Buy groceries",
+  "description": "Milk, bread, and eggs",
+  "status": "pending"
+}</pre>
+        </div>
+
+        <div class="endpoint">
+            <p><span class="method">GET</span> /get-all-todos</p>
+            <p>Returns all todos currently stored in memory.</p>
+        </div>
+
+        <div class="endpoint">
+            <p><span class="method">PUT</span> /update-todo/:id</p>
+            <p>Updates an existing todo using its id.</p>
+            <p><strong>Request body:</strong></p>
+            <pre>{
+  "title": "Updated title",
+  "description": "Updated description",
+  "status": "completed"
+}</pre>
+        </div>
+
+        <div class="endpoint">
+            <p><span class="method">DELETE</span> /delete-todo/:id</p>
+            <p>Deletes the todo with the specified id.</p>
+        </div>
+
+        <h2>Notes</h2>
+        <ul>
+            <li>Todos are stored in memory, so they are lost when the server restarts.</li>
+            <li>The frontend communicates with the API at <code>http://localhost:5000</code>.</li>
+        </ul>
+    </div>
+</body>
+
+</html>
